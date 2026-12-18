@@ -29,6 +29,9 @@ As configurações principais do meu **NAS HomeLab**. Construído a partir de um
 
 2. **Nuvem Privada:** Funciona como um armazenamento centralizado (estilo Google Drive) para compartilhamento seguro de arquivos com amigos.
 
+OBS:
+O Samba foi instalado diretamente no Debian 12 em vez de utilizar Docker ou máquinas virtuais. Como o servidor utiliza um netbook LG X130 com recursos limitados, evitar a camada de containerização, o que preserva recurso computacional,como memória RAM e CPU, mantendo a simplicidade de manutenção do serviço
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/670193b0-41e5-4e0b-a21d-fda1eab71c21" alt="Simulação de Conectividade Packet Tracer" width="700">
 </p>
@@ -130,6 +133,9 @@ The core configurations of my **NAS HomeLab**. Built from an older model laptop 
    * **1.1. Automatic Backup Script:** Includes a simple Bash script to back up the entire OPL folder content to any designated destination directory (such as an external HDD or USB flash drive).
 
 2. **Private Cloud Storage:** Acts as a centralized network storage (Google Drive alternative) for seamless file sharing with friends.
+
+Note:
+Samba was installed directly on Debian 12 (bare-metal) rather than using Docker or virtual machines. Since the server run on an LG X130 netbook with limited resources, avoiding a containerization layer helps conserve computing resources—such as RAM and CPU—while keeping the service simple to maintain.
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/670193b0-41e5-4e0b-a21d-fda1eab71c21" alt="Packet Tracer Simulation Demo" width="700">
